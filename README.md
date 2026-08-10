@@ -7,12 +7,13 @@
 ## About Me
 
 - Software Developer Intern @ **Sheetz** — Built backend automation and data engineering solutions for enterprise analytics
-- Research Assistant @ **Frost Entomological Museum** — Built Python data engineering tools for biodiversity research.
+- Research Assistant @ **Frost Entomological Museum** — Built Python data engineering tools for biodiversity research
 
 ### Builder of:
 
 - **LendScope** — AI-powered loan intelligence platform for borrowers and lenders
-- **SkinPulse** — AI-powered skin analysis platform for personalized skincare insights.
+- **SkinPulse** — AI-powered skin analysis platform for personalized skincare insights
+- **FreshStack** — Smart recipe-matching platform turning your pantry into personalized meal ideas
 
 Passionate about building full-stack applications, designing scalable backend and frontend systems, and applying machine learning to solve real-world problems! I enjoy taking ideas from concept to production by combining software engineering, AI, and intuitive user experiences.
 
