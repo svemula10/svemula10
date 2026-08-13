@@ -33,12 +33,12 @@ Currently exploring Agentic AI Systems, Retrieval-Augmented Generation (RAG), an
 
 ## Hobbies
 
-- **Pickleball** – Quickly becoming my favorite way to spend a weekend
-- **Cooking** – Always looking for the next recipe worth making again
-- **Reading** – Fiction fan with a soft spot for fantasy and sci-fi
-- **Movies** – Always down for a cinematic deep dive
-- **Poker** – Still chasing the perfect bluff
-- **Music** – Mostly pop, hip hop, and whatever's on repeat that week
+- **Pickleball** – Playing every chance I get
+- **Cooking** – Collecting recipes worth making twice
+- **Reading** – Mostly fantasy and sci-fi
+- **Movies** – Watch a lot, opinions on most of it
+- **Poker** – Play regularly, results vary
+- **Music** – Pop, hip hop, whatever's in rotation
 - **Guitar** – Always struggling with bar chords
 
 ---
