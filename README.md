@@ -13,6 +13,7 @@
 
 - **LendScope** — AI-powered loan intelligence platform for borrowers and lenders
 - **SkinPulse** — AI-powered skin analysis platform for personalized skincare insights
+- **MyCord** — Concurrent TCP Chat Client & Terminal UI
 - **FreshStack** — Smart recipe-matching platform turning your pantry into personalized meal ideas
 
 Passionate about building full-stack applications, designing scalable backend and frontend systems, and applying machine learning to solve real-world problems! I enjoy taking ideas from concept to production by combining software engineering, AI, and intuitive user experiences.
