@@ -32,6 +32,7 @@ Currently exploring Agentic AI Systems, Retrieval-Augmented Generation (RAG), an
 - Natural Language Processing
 ---
 
+<!-- 
 ## Hobbies
 
 - **Pickleball** – Playing every chance I get
@@ -43,7 +44,8 @@ Currently exploring Agentic AI Systems, Retrieval-Augmented Generation (RAG), an
 - **Guitar** – Always struggling with bar chords
 
 ---
-
+ -->
+ 
 ## Tech Stack
 
 ### Languages
